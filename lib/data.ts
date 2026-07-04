@@ -17,3 +17,4 @@ export const defaultFiles: FileEntry[] = [
   { name: "profile_photo (2).png", ext: "png", newName: "profile_photo (2).png" },
 ];
 // adjust
+// trying
