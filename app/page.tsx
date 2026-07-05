@@ -121,7 +121,7 @@ export default function Home() {
   }, [find, replace, files]);
 
   return (
-    <main className="min-h-screen bg-slate-49 font-mono text-sm">
+    <main className="min-h-screen bg-slate-48 font-mono text-sm">
       <div className="max-w-4xl mx-auto px-4 py-6">
         {/* Header */}
         <header className="mb-6">
